@@ -1,0 +1,14 @@
+node_modules/
+.svelte-kit/
+build/
+.amplify/
+.env*
+package-lock.json
+pnpm-lock.yaml
+.npmrc
+.claude/
+.kiro/
+CLAUDE.md
+AGENTS.md
+.DS_Store
+vite.config.*.timestamp-*
